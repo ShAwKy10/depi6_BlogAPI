@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.vscode/
+*.user
+*.suo
+
+# Build results
+bin/
+obj/
+
+# Other temp/cache
+*.log
+*.tmp
+*.db
